@@ -7,6 +7,11 @@ https://github.com/golang/vscode-go/blob/master/docs/debugging.md
 その場合はgoのupdateを検討する  
 ansibleだと`/home/isucon/xbuild/go-install -f 1.9 /home/isucon/local/go`こんな感じでinstallしていることがあるのでここのversionを変更する
 
+サーバ側で実行するコマンド(isucon7の予選の場合)
+```
+ISUBATA_DB_HOST=localhost ISUBATA_DB_USER=isucon  ISUBATA_DB_PASSWORD=isucon ../../bin/dlv debug --headless --listen=:2345 --log --api-version=2 --continue --accept-multiclient  
+```
+
 launch.json(isucon7の予選の場合)
 ```
 {
