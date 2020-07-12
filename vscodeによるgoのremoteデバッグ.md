@@ -1,0 +1,7 @@
+# 参考
+https://github.com/golang/vscode-go/blob/master/docs/debugging.md
+
+# 注意点
+古いisuconだとgoのversionが古いので各種ツールがインストールできないことがある  
+その場合はgoのupdateを検討する  
+ansibleだと`/home/isucon/xbuild/go-install -f 1.9 /home/isucon/local/go`こんな感じでinstallしていることがあるのでここのversionを変更する
