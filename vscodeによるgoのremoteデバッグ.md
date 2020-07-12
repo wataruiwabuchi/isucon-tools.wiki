@@ -7,7 +7,7 @@ https://github.com/golang/vscode-go/blob/master/docs/debugging.md
 その場合はgoのupdateを検討する  
 ansibleだと`/home/isucon/xbuild/go-install -f 1.9 /home/isucon/local/go`こんな感じでinstallしていることがあるのでここのversionを変更する
 
-launch.json
+launch.json(isucon7の予選の場合)
 ```
 {
     "name": "Launch remote",
